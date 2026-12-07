@@ -24,8 +24,7 @@ export function Nav() {
         <div className="flex justify-between items-center gap-6">
           <Link
             href="/"
-            className="font-display font-black text-xl md:text-2xl leading-none hover:text-riso-red transition-colors"
-            style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 48, 'WONK' 1" }}
+            className="font-display font-black text-xl md:text-2xl leading-none hover:text-riso-red transition-colors display-logo"
           >
             Orisabiyi David
           </Link>

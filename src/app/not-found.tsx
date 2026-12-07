@@ -4,8 +4,7 @@ export default function NotFound() {
   return (
     <div className="animate-page-in flex flex-col items-center justify-center min-h-[60vh] text-center">
       <span
-        className="font-display font-black text-[clamp(80px,20vw,200px)] leading-none mb-4"
-        style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+        className="font-display font-black text-[clamp(80px,20vw,200px)] leading-none mb-4 display-hero"
       >
         404<span className="text-riso-red">.</span>
       </span>

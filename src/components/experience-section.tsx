@@ -16,8 +16,7 @@ export function ExperienceSection({ className, showResume = false }: ExperienceS
             Experience
           </p>
           <h3
-            className="font-display font-black text-3xl md:text-5xl leading-none tracking-tight"
-            style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 144, 'WONK' 1" }}
+            className="font-display font-black text-3xl md:text-5xl leading-none tracking-tight display-hero"
           >
             Where I&rsquo;ve Shipped<span className="text-riso-red">.</span>
           </h3>
@@ -41,8 +40,7 @@ export function ExperienceSection({ className, showResume = false }: ExperienceS
           >
             <span
               aria-hidden
-              className="font-display font-black text-4xl md:text-6xl leading-none text-ink/15 transition-colors group-hover:text-riso-red"
-              style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 144" }}
+              className="font-display font-black text-4xl md:text-6xl leading-none text-ink/15 transition-colors group-hover:text-riso-red display-num"
             >
               {String(i + 1).padStart(2, "0")}
             </span>

@@ -22,8 +22,7 @@ export async function JournalCard() {
             Journal &middot; Substack
           </span>
           <h3
-            className="font-display font-black text-4xl md:text-5xl leading-[0.9] tracking-tight mb-4"
-            style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+            className="font-display font-black text-4xl md:text-5xl leading-[0.9] tracking-tight mb-4 display-hero"
           >
             Away from the code<span className="text-ink">.</span>
           </h3>
@@ -67,8 +66,7 @@ export async function JournalCard() {
                 </span>
               </div>
               <blockquote
-                className="font-display italic text-xl md:text-2xl leading-snug line-clamp-5 group-hover:text-riso-red transition-colors"
-                style={{ fontVariationSettings: "'SOFT' 60, 'opsz' 72" }}
+                className="font-display italic text-xl md:text-2xl leading-snug line-clamp-5 group-hover:text-riso-red transition-colors display-quote"
               >
                 &ldquo;{featured.body.replace(/\s*\n+\s*/g, " ")}&rdquo;
               </blockquote>

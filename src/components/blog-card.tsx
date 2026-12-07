@@ -38,8 +38,6 @@ export async function BlogCard() {
 
       <Link
         href="/blog"
-        target="_blank"
-        rel="noopener noreferrer"
         className="btn-neo bg-white"
       >
         View All Posts &rarr;

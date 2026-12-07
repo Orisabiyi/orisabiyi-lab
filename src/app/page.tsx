@@ -25,8 +25,7 @@ export default function HomePage() {
         <div className="flex flex-col-reverse md:flex-row md:items-start md:gap-10">
           <div className="flex-1 min-w-0">
             <h1
-              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(56px,12vw,176px)] m-0"
-              style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(56px,12vw,176px)] m-0 display-hero"
             >
               Orisabiyi
               <br />
@@ -106,7 +105,7 @@ export default function HomePage() {
         <BlogCard />
 
         {/* ── Projects Preview ── */}
-        < div className="card-neo flex flex-col text-center" >
+        <div className="card-neo flex flex-col text-center">
           <h3 className="text-2xl font-black mb-4">Projects</h3>
           <div className="flex-1 mb-4">
             {projects.slice(0, 3).map((p) => (
@@ -119,7 +118,7 @@ export default function HomePage() {
           <Link href="/works" className="btn-neo bg-white mx-auto">
             View All Projects
           </Link>
-        </div >
+        </div>
 
         {/* ── Journal (Substack) ── */}
         <JournalCard />
@@ -139,8 +138,7 @@ export default function HomePage() {
                 {stat.label}
               </p>
               <span
-                className="font-display font-black text-7xl leading-none mb-2"
-                style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 144" }}
+                className="font-display font-black text-7xl leading-none mb-2 display-num"
               >
                 {stat.number}
               </span>
@@ -158,8 +156,7 @@ export default function HomePage() {
           </p>
           <h3 className="text-2xl font-black mb-4">Programming</h3>
           <span
-            className="font-display font-black text-7xl leading-none mb-2"
-            style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 144" }}
+            className="font-display font-black text-7xl leading-none mb-2 display-num"
           >
             {totalTech}
           </span>
@@ -170,9 +167,9 @@ export default function HomePage() {
             View Stack
           </Link>
         </div>
-      </div >
+      </div>
 
       <Footer />
-    </div >
+    </div>
   );
 }

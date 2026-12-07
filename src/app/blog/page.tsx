@@ -37,19 +37,13 @@ export default async function BlogPage() {
               Writing
             </p>
             <h1
-              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,120px)]"
-              style={{
-                fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1",
-              }}>
+              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,120px)] display-hero">
               Blog<span className="text-riso-red">.</span>
             </h1>
           </div>
           <div className="text-right hidden md:block">
             <span
-              className="font-display font-black text-5xl leading-none block"
-              style={{
-                fontVariationSettings: "'SOFT' 80, 'opsz' 144",
-              }}>
+              className="font-display font-black text-5xl leading-none block display-num">
               {posts.length}
             </span>
             <p className="text-xs font-bold uppercase tracking-widest opacity-60 mt-1">
@@ -99,10 +93,7 @@ export default async function BlogPage() {
               </div>
 
               <h2
-                className="font-display font-black text-2xl md:text-4xl leading-[0.95] tracking-tight mb-4 group-hover:text-riso-red transition-colors"
-                style={{
-                  fontVariationSettings: "'SOFT' 60, 'opsz' 72, 'WONK' 1",
-                }}>
+                className="font-display font-black text-2xl md:text-4xl leading-[0.95] tracking-tight mb-4 group-hover:text-riso-red transition-colors display-quote">
                 {featured.title}
               </h2>
 
@@ -148,10 +139,7 @@ export default async function BlogPage() {
                 {/* Year label */}
                 <div className="shrink-0 w-[100px] md:w-[140px]">
                   <span
-                    className="font-display font-black text-5xl md:text-7xl leading-none text-ink/20 block"
-                    style={{
-                      fontVariationSettings: "'SOFT' 80, 'opsz' 144",
-                    }}>
+                    className="font-display font-black text-5xl md:text-7xl leading-none text-ink/20 block display-num">
                     {year}
                   </span>
                   <p className="text-xs font-bold uppercase tracking-widest opacity-60 mt-1">

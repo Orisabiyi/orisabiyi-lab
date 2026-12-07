@@ -60,11 +60,10 @@ export function ProjectCover({
       </span>
       <span
         className={cn(
-          "font-display font-black leading-[0.85] tracking-[-0.03em] transition-transform duration-500",
+          "font-display font-black display-hero leading-[0.85] tracking-[-0.03em] transition-transform duration-500",
           size === "hero" ? "text-[clamp(48px,9vw,110px)]" : "text-[clamp(44px,7vw,72px)]",
           imageClassName
         )}
-        style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
       >
         {project.title}
         <span className={project.accent === "red" ? "text-ink" : "text-riso-red"}>.</span>

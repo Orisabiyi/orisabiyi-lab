@@ -20,8 +20,7 @@ export default function WorksPage() {
     <div className="animate-page-in">
       <section className="mb-12 md:mb-16">
         <h1
-          className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,140px)] mb-4"
-          style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+          className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,140px)] mb-4 display-hero"
         >
           Projects<span className="text-riso-red">.</span>
         </h1>

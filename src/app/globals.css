@@ -35,26 +35,44 @@
     -webkit-font-smoothing: antialiased;
   }
   ::selection {
-    background: rgba(255, 65, 51, 0.2);
+    background: color-mix(in srgb, var(--color-riso-red) 20%, transparent);
   }
+}
+
+/* Fraunces variable-axis presets. Pair with font-display font-black. */
+@utility display-hero {
+  /* page titles, card headlines, project covers */
+  font-variation-settings: "SOFT" 90, "opsz" 144, "WONK" 1;
+}
+@utility display-num {
+  /* big stat figures and list numerals */
+  font-variation-settings: "SOFT" 80, "opsz" 144;
+}
+@utility display-quote {
+  /* mid-size italic quotes and featured titles */
+  font-variation-settings: "SOFT" 60, "opsz" 72, "WONK" 1;
+}
+@utility display-logo {
+  /* small wordmark in the nav */
+  font-variation-settings: "SOFT" 80, "opsz" 48, "WONK" 1;
 }
 
 @layer components {
   .shadow-neo {
-    box-shadow: 4px 4px 0 0 #0d0d0d;
+    box-shadow: 4px 4px 0 0 var(--color-ink);
   }
   .shadow-neo-sm {
-    box-shadow: 3px 3px 0 0 #0d0d0d;
+    box-shadow: 3px 3px 0 0 var(--color-ink);
   }
   .shadow-neo-btn {
-    box-shadow: 2px 2px 0 0 #0d0d0d;
+    box-shadow: 2px 2px 0 0 var(--color-ink);
   }
   .btn-neo {
     display: inline-block;
     padding: 12px 24px;
-    border: 2px solid #0d0d0d;
+    border: 2px solid var(--color-ink);
     font-weight: 700;
-    box-shadow: 3px 3px 0 0 #0d0d0d;
+    box-shadow: 3px 3px 0 0 var(--color-ink);
     transition: all 0.15s ease;
   }
   .btn-neo:hover {
@@ -62,8 +80,8 @@
     transform: translate(3px, 3px);
   }
   .card-neo {
-    border: 4px solid #0d0d0d;
-    box-shadow: 4px 4px 0 0 #0d0d0d;
+    border: 4px solid var(--color-ink);
+    box-shadow: 4px 4px 0 0 var(--color-ink);
     background: white;
     padding: 32px;
     border-radius: 0;

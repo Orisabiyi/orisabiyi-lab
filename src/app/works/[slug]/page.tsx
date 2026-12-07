@@ -53,8 +53,7 @@ export default async function ProjectPage({ params }: Props) {
 
       <div className="card-neo mb-6">
         <h1
-          className="font-display font-black leading-[0.9] tracking-[-0.03em] text-[clamp(36px,6vw,80px)] mb-6"
-          style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+          className="font-display font-black leading-[0.9] tracking-[-0.03em] text-[clamp(36px,6vw,80px)] mb-6 display-hero"
         >
           {project.title}<span className="text-riso-red">.</span>
         </h1>

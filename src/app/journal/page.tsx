@@ -34,16 +34,14 @@ export default async function JournalPage() {
               Writing &middot; Substack
             </p>
             <h1
-              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,120px)]"
-              style={{ fontVariationSettings: "'SOFT' 90, 'opsz' 144, 'WONK' 1" }}
+              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(48px,10vw,120px)] display-hero"
             >
               Journal<span className="text-riso-red">.</span>
             </h1>
           </div>
           <div className="text-right hidden md:block">
             <span
-              className="font-display font-black text-5xl leading-none block"
-              style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 144" }}
+              className="font-display font-black text-5xl leading-none block display-num"
             >
               {notes.length + posts.length}
             </span>
@@ -101,8 +99,7 @@ export default async function JournalPage() {
                     {post.date} &middot; {post.readTime}
                   </p>
                   <h2
-                    className="font-display font-black text-2xl md:text-3xl leading-[0.95] tracking-tight mb-3 group-hover:text-riso-red transition-colors"
-                    style={{ fontVariationSettings: "'SOFT' 60, 'opsz' 72, 'WONK' 1" }}
+                    className="font-display font-black text-2xl md:text-3xl leading-[0.95] tracking-tight mb-3 group-hover:text-riso-red transition-colors display-quote"
                   >
                     {post.title}
                   </h2>
