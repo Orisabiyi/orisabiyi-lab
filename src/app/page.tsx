@@ -1,5 +1,3 @@
-import avatarImg from "@/assets/david-pic-1.png";
-import Image from "next/image";
 import Link from "next/link";
 import { Github, Linkedin, Mail, Twitter } from "lucide-react";
 import { SITE, stats, techStack } from "@/data/constants";
@@ -8,6 +6,8 @@ import { Footer } from "@/components/footer";
 import { BlogCard } from "@/components/blog-card";
 import { JournalCard } from "@/components/journal-card";
 import { ExperienceSection } from "@/components/experience-section";
+import { Hero } from "@/components/hero";
+import { WhatsUpSection } from "@/components/whats-up-section";
 
 const socials = [
   { label: "GitHub", href: SITE.social.GitHub, icon: Github },
@@ -21,32 +21,8 @@ export default function HomePage() {
 
   return (
     <div className="animate-page-in">
-      <section className="mb-12 md:mb-16">
-        <div className="flex flex-col-reverse md:flex-row md:items-start md:gap-10">
-          <div className="flex-1 min-w-0">
-            <h1
-              className="font-display font-black leading-[0.86] tracking-[-0.04em] text-[clamp(56px,12vw,176px)] m-0 display-hero"
-            >
-              Orisabiyi
-              <br />
-              David<span className="text-riso-red">.</span>
-            </h1>
-            <p className="mt-6 font-semibold tracking-tight text-[clamp(18px,2.2vw,26px)]">
-              Engineer{" "}
-              <span className="text-riso-red font-bold mx-1">&middot;</span>{" "}
-              Builder{" "}
-              <span className="text-riso-red font-bold mx-1">&middot;</span>{" "}
-              Creator
-            </p>
-            <p className="mt-4 text-base md:text-lg opacity-75 max-w-[62ch] leading-relaxed">
-              {SITE.bio}
-            </p>
-          </div>
-          <figure className="flex-shrink-0 mx-auto md:mx-0 mb-6 md:mb-0">
-            <Image src={avatarImg} alt="Orisabiyi David" className="w-32 h-32 md:w-40 md:h-40 border-4 border-ink shadow-neo object-cover" />
-          </figure>
-        </div>
-      </section>
+      <Hero />
+      <WhatsUpSection />
 
       <div className="relative mb-12 md:mb-16">
         <div className="border-t-2 border-ink" />
