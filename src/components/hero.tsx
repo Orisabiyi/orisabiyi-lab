@@ -1,7 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
-import avatarImg from "@/assets/david-pic-1.png";
-import avatarCapImg from "@/assets/david-pic-4.png";
+import avatarImg from "@/assets/david-pic-1.webp";
+import avatarCapImg from "@/assets/david-pic-4.webp";
 import { cn } from "@/lib/utils";
 
 /** Hand-drawn arrow pointing up and to the right. Mirror with -scale-x-100. */

@@ -1,6 +1,6 @@
 import { Layers, MapPinOff, Route, Sparkles, type LucideIcon } from "lucide-react";
-import portraitImg from "@/assets/david-pic-2.png";
-import casualImg from "@/assets/david-pic-3.png";
+import portraitImg from "@/assets/david-pic-2.webp";
+import casualImg from "@/assets/david-pic-3.webp";
 import { Polaroid } from "@/components/polaroid";
 import { cn } from "@/lib/utils";
 
