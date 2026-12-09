@@ -1,6 +1,7 @@
-import sloMuse1 from "@/assets/projects/slo-muse/slo-muse-1.jpg";
-import sloMuse2 from "@/assets/projects/slo-muse/slo-muse-2.jpg";
-import sloMuse3 from "@/assets/projects/slo-muse/slo-muse-3.jpg";
+import sloMuse1 from "@/assets/projects/slo-muse/slo-muse-1.webp";
+import sloMuse2 from "@/assets/projects/slo-muse/slo-muse-2.webp";
+import sloMuse3 from "@/assets/projects/slo-muse/slo-muse-3.webp";
+import sloMuse4 from "@/assets/projects/slo-muse/slo-muse-4.webp";
 
 import type { StaticImageData } from "next/image";
 
@@ -40,7 +41,7 @@ export const projects: Project[] = [
       "PWA",
     ],
     image: sloMuse1,
-    gallery: [sloMuse2, sloMuse3],
+    gallery: [sloMuse2, sloMuse3, sloMuse4],
     link: "https://slomusebrand.com",
   },
   {
